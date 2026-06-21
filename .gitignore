@@ -1,0 +1,9 @@
+# Dependency directories (never upload this)
+node_modules/
+
+# Environment secrets / Configuration
+.env
+
+# Operating system files
+.DS_Store
+Thumbs.db
