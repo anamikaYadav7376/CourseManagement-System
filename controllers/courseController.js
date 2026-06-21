@@ -48,5 +48,5 @@ exports.searchCourse = async (req, res) => {
         courseName: { $regex: keyword, $options: "i" }
     });
 
-    res.render("courses", { allCourses: courses });
+    res.render("searchCourse", { allCourses: courses });
 };
