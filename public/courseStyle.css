@@ -1,0 +1,204 @@
+/* Base Resets */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f8fafc;
+    color: #334155;
+    padding: 40px 20px;
+}
+
+.dashboard-wrapper {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* Header Layout */
+.header-section {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 32px;
+    border-bottom: 2px solid #e2e8f0;
+    padding-bottom: 16px;
+}
+
+h1 {
+    font-size: 28px;
+    color: #1e293b;
+}
+
+.btn-add {
+    background-color: #10b981;
+    color: white;
+    text-decoration: none;
+    padding: 10px 20px;
+    border-radius: 6px;
+    font-weight: 600;
+    transition: background 0.2s;
+}
+
+.btn-add:hover {
+    background-color: #059669;
+}
+
+/* Grid Container for Cards */
+.container {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 24px;
+}
+
+/* Clean Individual Cards */
+.card {
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    padding: 24px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+}
+
+.course-title {
+    font-size: 20px;
+    color: #0f172a;
+    margin-bottom: 14px;
+}
+
+.card-body {
+    margin-bottom: 20px;
+}
+
+.info {
+    font-size: 15px;
+    margin-bottom: 8px;
+    color: #475569;
+}
+
+/* Online / Offline Badges */
+.badge {
+    display: inline-block;
+    padding: 4px 10px;
+    font-size: 12px;
+    font-weight: 700;
+    border-radius: 12px;
+    text-transform: uppercase;
+    margin-top: 4px;
+}
+
+.badge.online {
+    background-color: #dbeafe;
+    color: #1d4ed8;
+}
+
+.badge.offline {
+    background-color: #fef3c7;
+    color: #b45309;
+}
+
+/* Actions Row */
+.actions {
+    display: flex;
+    gap: 12px;
+    border-top: 1px solid #f1f5f9;
+    padding-top: 16px;
+}
+
+.actions a {
+    flex: 1;
+    text-align: center;
+    text-decoration: none;
+    padding: 8px 0;
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: 600;
+    transition: background 0.2s;
+}
+
+.btn-edit {
+    background-color: #eff6ff;
+    color: #2563eb;
+}
+
+.btn-edit:hover {
+    background-color: #dbeafe;
+}
+
+.btn-delete {
+    background-color: #fef2f2;
+    color: #dc2626;
+}
+
+.btn-delete:hover {
+    background-color: #fee2e2;
+}
+
+.no-data {
+    grid-column: 1 / -1;
+    text-align: center;
+    padding: 40px;
+    color: #64748b;
+    font-style: italic;
+    background: #f1f5f9;
+    border-radius: 8px;
+}
+
+/* Update this layout block so items sit cleanly */
+.header-section {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 32px;
+    border-bottom: 2px solid #e2e8f0;
+    padding-bottom: 16px;
+    flex-wrap: wrap;
+    gap: 16px;
+}
+
+/* Container keeping the buttons grouped together */
+.action-buttons {
+    display: flex;
+    gap: 12px;
+}
+
+/* Style for the Go Back Home Button */
+.btn-home {
+    background-color: #64748b;
+    color: white;
+    text-decoration: none;
+    padding: 10px 20px;
+    border-radius: 6px;
+    font-weight: 600;
+    transition: background 0.2s;
+}
+
+.btn-home:hover {
+    background-color: #475569;
+}
+
+/* Ensure Add Button matches sizing */
+.btn-add {
+    background-color: #10b981;
+    color: white;
+    text-decoration: none;
+    padding: 10px 20px;
+    border-radius: 6px;
+    font-weight: 600;
+    transition: background 0.2s;
+}
+
+.btn-add:hover {
+    background-color: #059669;
+}

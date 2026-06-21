@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Update Course</title>
+    <link rel="stylesheet" href="/updateStyle.css">
+</head>
+
+<body>
+
+    <div class="box">
+
+        <h2>Update Course</h2>
+
+        <!-- Fixed the accidental early closing </form> tag here -->
+        <form action="/update/<%= data._id %>" method="POST">
+
+            <div class="form-group">
+                <label for="courseName">Course Name</label>
+                <input type="text" id="courseName" name="courseName" value="<%= data.courseName %>" placeholder="Enter course name" required>
+            </div>
+
+            <div class="form-group">
+                <label for="trainerName">Trainer Name</label>
+                <input type="text" id="trainerName" name="trainerName" value="<%= data.trainerName %>" placeholder="Enter trainer's name" required>
+            </div>
+
+            <div class="form-group">
+                <label for="duration">Duration (e.g., 3 Months)</label>
+                <input type="text" id="duration" name="duration" value="<%= data.duration %>" placeholder="e.g., 3 months" required>
+            </div>
+
+            <div class="form-group">
+                <label for="fees">Course Fees (₹)</label>
+                <input type="number" id="fees" name="fees" value="<%= data.fees %>" placeholder="Enter fee amount" required>
+            </div>
+
+            <div class="form-group">
+                <label for="mode">Training Mode</label>
+                <select id="mode" name="mode">
+                    <option value="Online" <%= data.mode === "Online" ? "selected" : "" %>>Online</option>
+                    <option value="Offline" <%= data.mode === "Offline" ? "selected" : "" %>>Offline</option>
+                </select>
+            </div>
+
+            <button type="submit" class="btn-submit">Save Changes</button>
+
+        </form>
+
+    </div>
+
+</body>
+
+</html>
